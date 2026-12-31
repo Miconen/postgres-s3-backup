@@ -1,6 +1,6 @@
-# postgres-r2-backup
+# postgres-s3-backup
 
-Dumps a Postgres database with `pg_dump` and uploads it to Cloudflare R2 (or any S3-compatible storage). It runs once and exits, so it is meant to run as a cron job, for example a Railway service with a cron schedule.
+Dumps a Postgres database with `pg_dump` and uploads it to S3-compatible storage: Cloudflare R2, Backblaze B2, AWS S3, MinIO. The examples below use R2. It runs once and exits, so it is meant to run as a cron job, for example a Railway service with a cron schedule.
 
 Old backups are deleted by a lifecycle rule on the bucket, not by this script.
 

@@ -1,4 +1,4 @@
-# Dumps DATABASE_URL and uploads it to an R2 (or any S3-compatible) bucket.
+# Dumps DATABASE_URL and uploads it to an S3-compatible bucket (R2, B2, S3...).
 # Runs once and exits, so it suits a cron schedule.
 set -eu
 
